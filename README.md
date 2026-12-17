@@ -6,7 +6,7 @@
 
 ### WordPress Developer | MERN Stack Developer | AI Agent Learner
 
-I create modern, responsive websites and full-stack web applications — from WordPress business sites and WooCommerce stores to custom React applications.
+I build modern, responsive websites using both WordPress and custom development technologies like React.js and the MERN stack. From business websites and WooCommerce stores to fully custom web applications, I turn ideas into functional digital experiences.
 
 Currently exploring **Python, AI Agents, Agentic AI & automation**.
 
